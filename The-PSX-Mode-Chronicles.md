@@ -1,6 +1,6 @@
 # The things to look into
-* SPU sample rate
-* Forcing 4:3 would be a nice QoL improvement
+* [SPU Sample Rate](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#spu-sample-rate)
+* [Forcing 4:3 would be a nice QoL improvement](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#forcing-43-would-be-a-nice-qol-improvement)
 * Literally unbreak SIO
 * DMA 3 x 10^99
 * PGIF FIFO is a waterfall
