@@ -1,1 +1,1 @@
-Welcome to the pcsx2 wiki!
+[The PSX Mode Chronicles](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles)
