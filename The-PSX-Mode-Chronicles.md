@@ -19,13 +19,16 @@ Very few PSX titles are known to support 16:9. Adding a checkbox to the GS windo
 PSX titles exist that despite having SIO interrupts _functioning_, are not able to interface with PSX memcards still. Need to figure out what is at the core of this. Data values being plugged into SIO that haven't been discovered yet? PCSX2's SIO implementation is almost entirely based on SIO2 and not SIO0, maybe there's something that isn't properly changed in PSX mode init? [Compiling a list of PSX games that do and don't work](https://forums.pcsx2.net/Thread-PSX-Memory-Card-Compatibility). Notable, Final Fantasy 8 is spewing out console messages about an SIO data value that it does not have a routine to handle.
 
 ## DMA 3 x 10^99
-DMA 3 is the DMA channel for disc access, and this has a field day on FMVs. Lots of `DMA 3 NOT READY`. **_Lots_**. Suspected to be an issue with timings. Audio either doesn't load or the next chunk plays before the last finished. Visuals are sped up and only part of a frame is loaded. This suggests a clock may be running too fast.
+DMA 3 is the DMA channel for disc access, and this has a field day on FMVs. Lots of `DMA 3 NOT READY`. Audio either doesn't load or the next chunk plays before the last finished. Visuals are sped up and only part of a frame is loaded. This suggests a clock may be running too fast.
 
 ## PGIF FIFO is a waterfall
-Running the EE in interpreter mode with EE cache enabled not only absolutely breaks things, but we get this waterfalling through console: `PGIF FIFO overflow! sz= 8`
+Running the EE in interpreter mode with EE cache enabled not only absolutely breaks things, but we get this waterfalling through console: `PGIF FIFO overflow! sz= 8`. I suppose it is expected that EE cache may mess things up, but the unpredictability of how it does is worrysome. In Digimon World 3, three different behaviors can occur:
+1. The game completely freezes, but the last audio voice continues to play, slowly fading out after a few seconds. Letting the game sit and age much longer without rebooting or loading a save state back into memory risks crashing the entire emulator.
+2. The game can proceed normally, but the EE interpreter and EE cache together prove that absolute zero is not just a theory and that particles and matter can in fact have zero energy and cease movement altogether. 
+3. A behavior similar to selecting no renderer in GS; the current frame freezes on screen but audio continues to play, and disabling the frame limiter gives an extreme speed boost. However, controller input is also either lost, or the sounds from on screen cursors moving are not playing. There's no way to tell without seeing screen output.
 
 ## Why is VIF having a field day
-VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems active when FMV playback is running. Some console output courtesy of CK1:
+VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems active when FMV playback is running. I suspect it _could_ be related to the DMA 3 problem, but there's no proof to indicate this as a fact. Some console output courtesy of CK1:
 
 `eReg(00206750 a95fa88f): HwRead32     @ 0x10003C00/VIF1_STAT        -> 0x00000041`
 
@@ -36,4 +39,4 @@ VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems 
 `eReg(00206790 a95fa89c): HwWrite128   @ 0x10005000/VIF1_FIFO        <- 0x57720054.00`
 
 ## GS HW, perhaps within the next decade or so?
-Less dreams, more memes. Perhaps we'll get adventurous enough for this one at some point.
+Less dreams, more memes. Perhaps we'll get adventurous enough for this one at some point. Various types of corruption ranging from scrambled textures, abhorrent upscale lines, and flickering problems.
