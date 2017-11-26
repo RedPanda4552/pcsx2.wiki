@@ -3,7 +3,7 @@
 * [Forcing 4:3 would be a nice QoL improvement](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#forcing-43-would-be-a-nice-qol-improvement)
 * [Literally unbreak SIO](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#literally-unbreak-sio)
 * [DMA 3 x 10^99](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#dma-3-x-1099)
-* PGIF FIFO is a waterfall
+* [PGIF FIFO is a waterfall](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#pgif-fifo-is-a-waterfall)
 * Why is VIF having a field day
 * GS HW, perhaps within the next decade or so?
 
