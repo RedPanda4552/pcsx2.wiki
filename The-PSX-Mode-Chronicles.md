@@ -4,7 +4,7 @@
 * [Literally unbreak SIO](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#literally-unbreak-sio)
 * [DMA 3 x 10^99](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#dma-3-x-1099)
 * [PGIF FIFO is a waterfall](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#pgif-fifo-is-a-waterfall)
-* Why is VIF having a field day
+* [Why is VIF having a field day](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#why-is-vif-having-a-field-day)
 * GS HW, perhaps within the next decade or so?
 
 ## SPU sample rate
