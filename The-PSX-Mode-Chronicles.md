@@ -5,7 +5,7 @@
 * [DMA 3 x 10^99](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#dma-3-x-1099)
 * [PGIF FIFO is a waterfall](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#pgif-fifo-is-a-waterfall)
 * [Why is VIF having a field day](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#why-is-vif-having-a-field-day)
-* GS HW, perhaps within the next decade or so?
+* [GS HW, perhaps within the next decade or so?](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#gs-hw-perhaps-within-the-next-decade-or-so)
 
 ## SPU sample rate
 The PS2 sample rate for audio is 48000 Hz, PSX is 44100 Hz. An adjustment needs to be made to fix pitch shift in PSX games. Note that Spu2-X does make somewhat frequently make use of local vars and magic numbers relating to sample rate, so this may be a bit of an overhaul to centralize the rate and make it adjustable. The plugin doesn't seem to respond to sample rate changes in real time, so a plugin close/open in the PCSX2 core is likely a requirement for this.
@@ -24,6 +24,7 @@ Running the EE in interpreter mode with EE cache enabled not only absolutely bre
 
 ## Why is VIF having a field day
 VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems active when FMV playback is running. Some console output courtesy of CK1:
+
 `eReg(00206750 a95fa88f): HwRead32     @ 0x10003C00/VIF1_STAT        -> 0x00000041
 eReg(00206790 a95fa89c): HwWrite128   @ 0x10005000/VIF1_FIFO        <- 0x8325A0C9.5472005A.00557300.71005774
 VIF (00206790 a95fa89c): WriteFIFO/VIF1 <- 0x8325A0C9.5472005A.00557300.71005774
