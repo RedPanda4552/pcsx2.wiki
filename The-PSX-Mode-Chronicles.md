@@ -28,8 +28,11 @@ Running the EE in interpreter mode with EE cache enabled not only absolutely bre
 VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems active when FMV playback is running. Some console output courtesy of CK1:
 
 `eReg(00206750 a95fa88f): HwRead32     @ 0x10003C00/VIF1_STAT        -> 0x00000041`
+
 `eReg(00206790 a95fa89c): HwWrite128   @ 0x10005000/VIF1_FIFO        <- 0x8325A0C9.5472005A.00557300.71005774`
+
 `VIF (00206790 a95fa89c): WriteFIFO/VIF1 <- 0x8325A0C9.5472005A.00557300.71005774`
+
 `eReg(00206790 a95fa89c): HwWrite128   @ 0x10005000/VIF1_FIFO        <- 0x57720054.00`
 
 ## GS HW, perhaps within the next decade or so?
