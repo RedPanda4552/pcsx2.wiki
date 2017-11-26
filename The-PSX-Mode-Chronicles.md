@@ -1,7 +1,7 @@
 # The things to look into
 * [SPU Sample Rate](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#spu-sample-rate)
 * [Forcing 4:3 would be a nice QoL improvement](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#forcing-43-would-be-a-nice-qol-improvement)
-* Literally unbreak SIO
+* [Literally unbreak SIO](https://github.com/RedPanda4552/pcsx2/wiki/The-PSX-Mode-Chronicles#literally-unbreak-sio)
 * DMA 3 x 10^99
 * PGIF FIFO is a waterfall
 * Why is VIF having a field day
