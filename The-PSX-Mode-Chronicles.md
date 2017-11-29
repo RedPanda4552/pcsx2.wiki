@@ -43,4 +43,4 @@ VIF is another subsystem gone rogue. The exact problem is unknown but VIF seems 
 `eReg(00206790 a95fa89c): HwWrite128   @ 0x10005000/VIF1_FIFO        <- 0x57720054.00`
 
 ## GS HW, perhaps within the next decade or so?
-Less dreams, more memes. Perhaps we'll get adventurous enough for this one at some point. Various types of corruption ranging from scrambled textures, abhorrent upscale lines, and flickering problems.
+Less dreams, more memes. Perhaps we'll get adventurous enough for this one at some point. Various types of corruption ranging from scrambled textures, abhorrent upscale lines, and flickering problems. Apparently even the SW renderers have problems, so this probably isn't happening any time soon...
